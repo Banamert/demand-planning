@@ -6,7 +6,7 @@
 
 **Python · scikit-learn · Time-series backtesting · Inventory planning · GitHub Actions**
 
-A reproducible, AI-assisted portfolio learning project: predict daily retail demand and convert the forecast into an actionable, pack-rounded replenishment plan. The 8,760 daily observations across 12 products are **synthetic unconstrained demand**, not real transactions or professional work experience.
+A reproducible portfolio learning project: predict daily retail demand and convert the forecast into an actionable, pack-rounded replenishment plan. The 8,760 daily observations across 12 products are **synthetic unconstrained demand**, not real transactions or professional work experience.
 
 ## Results
 

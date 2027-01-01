@@ -6,7 +6,7 @@
 
 **Python · scikit-learn · Zeitreihenvalidierung · Bestandsmanagement · GitHub Actions**
 
-KI-unterstütztes Lern- und Portfolio-Projekt zur Prognose des täglichen Bedarfs und Ableitung von Bestellmengen. Die 8.760 Tagesbeobachtungen für zwölf Produkte sind **synthetisch** und bilden keinen echten Handel oder berufliche Erfahrung ab.
+Reproduzierbares Lern- und Portfolio-Projekt zur Prognose des täglichen Bedarfs und Ableitung von Bestellmengen. Die 8.760 Tagesbeobachtungen für zwölf Produkte sind **synthetisch** und bilden keinen echten Handel oder berufliche Erfahrung ab.
 
 ## Modellergebnis
 
