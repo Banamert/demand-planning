@@ -1,9 +1,10 @@
 # Demand Planning · Forecast & Inventory Optimisation
 
+[![Forecast checks](https://github.com/Banamert/demand-planning/actions/workflows/ci.yml/badge.svg)](https://github.com/Banamert/demand-planning/actions/workflows/ci.yml)
 
-[Deutsch](README.de.md) | [Offline bilingual simulator](demo/index.html) | [CSV plan](demo/replenishment.csv) | [Model results](demo/report.json)
+[Deutsch](README.de.md) | [Live bilingual simulator](https://banamert.github.io/demand-planning/) | [CSV plan](demo/replenishment.csv) | [Model results](demo/report.json)
 
-**Python · scikit-learn · Time-series backtesting · Inventory planning · Automated tests**
+**Python · scikit-learn · Time-series backtesting · Inventory planning · GitHub Actions**
 
 A reproducible, AI-assisted portfolio learning project: predict daily retail demand and convert the forecast into an actionable, pack-rounded replenishment plan. The 8,760 daily observations across 12 products are **synthetic unconstrained demand**, not real transactions or professional work experience.
 
@@ -48,7 +49,7 @@ python -m unittest discover -s tests -v
 python forecast.py
 ```
 
-Open `demo/index.html` in a browser. The generated JSON contains forecasts, test metrics and default inventory policies; the CSV is suitable for Excel or Power BI import (no PBIX file is supplied). The local test suite contains 14 automated tests.
+Open `demo/index.html` in a browser. The generated JSON contains forecasts, test metrics and default inventory policies; the CSV is suitable for Excel or Power BI import (no PBIX file is supplied). GitHub Actions checks all 14 tests and regenerates the demo.
 
 ## Limitations and interview discussion
 

@@ -1,9 +1,10 @@
 # Absatzprognose & Bestandsplanung
 
+[![Forecast checks](https://github.com/Banamert/demand-planning/actions/workflows/ci.yml/badge.svg)](https://github.com/Banamert/demand-planning/actions/workflows/ci.yml)
 
-[English](README.md) | [Offline-Simulator](demo/index.html) | [CSV-Bestellplan](demo/replenishment.csv)
+[English](README.md) | [Live-Simulator](https://banamert.github.io/demand-planning/?lang=de) | [CSV-Bestellplan](demo/replenishment.csv)
 
-**Python · scikit-learn · Zeitreihenvalidierung · Bestandsmanagement · Automated tests**
+**Python · scikit-learn · Zeitreihenvalidierung · Bestandsmanagement · GitHub Actions**
 
 KI-unterstütztes Lern- und Portfolio-Projekt zur Prognose des täglichen Bedarfs und Ableitung von Bestellmengen. Die 8.760 Tagesbeobachtungen für zwölf Produkte sind **synthetisch** und bilden keinen echten Handel oder berufliche Erfahrung ab.
 
